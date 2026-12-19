@@ -55,8 +55,6 @@ Es una aplicación React estática (TypeScript y Vite), sin backend, cuentas ni 
 | `src/svg-map/` | El mapa: interfaz, lienzo, nodos, conexiones, cámara y panel de fuentes. |
 | `public/_headers` | Cabeceras de seguridad (CSP estricta) para servidores que las soportan. |
 
-Lo desarrollé con asistentes de IA (Codex, Antigravity y Claude): yo definí qué temas incluir y cómo organizarlos, diseñé las rutas, elegí las referencias, probé el mapa y revisé los resultados.
-
 ### Pruebas
 
 ```bash
